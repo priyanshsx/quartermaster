@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quartermaster | Quantitative research dashboard</title>
-    <meta name="description" content="Historical market research across crypto, equities and commodities. Audit the data, then see what risk and return actually looked like.">
+    <title>Quartermaster | Open-source market research</title>
+    <meta name="description" content="Open-source market research tools for crypto, equities and commodities, built by independent contributors.">
 
     <!-- Open Graph / social preview -->
     <meta property="og:title" content="Quartermaster">
-    <meta property="og:description" content="Source, clean, and visualise risk and returns across crypto, equities and commodities.">
+    <meta property="og:description" content="Open-source market research tools for crypto, equities and commodities.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://quartermasterlabs.com/">
     <meta property="og:image" content="https://quartermasterlabs.com/assets/og-image.png">
@@ -34,10 +34,12 @@
     <div class="wrap">
         <a class="nav-brand" href="/">Quartermaster<span class="mono-accent">_</span></a>
         <div class="nav-links">
+            <a href="projects.html">Projects</a>
+            <a href="contributors.html">Contributors</a>
             <a href="docs.html">Docs</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
-            <a class="cta-button small" href="https://app.quartermasterlabs.com">Launch app</a>
+            <a class="cta-button small" href="https://github.com/priyanshsx">GitHub</a>
         </div>
     </div>
 </nav>
@@ -47,18 +49,121 @@
         <div class="container">
             <div class="status-badge">
                 <div class="dot"></div>
-                V1 Live
+                Open source · 3 projects
             </div>
 
             <h1>Quartermaster<span class="mono-accent">_</span></h1>
 
             <p class="description">
-                Source historical data. Audit its integrity. Visualise risk/return and quant metrics over any timeframe.
+                Open-source research tools for crypto, equities and commodities.
             </p>
 
+            <div class="features">
+                <span>crypto</span><span>equities</span><span>commodities</span><span>onchain</span>
+            </div>
+
             <div class="hero-actions">
-                <a class="cta-button" href="https://app.quartermasterlabs.com">Launch app</a>
-                <a class="ghost-button" href="docs.html">Read the methodology</a>
+                <a class="cta-button" href="projects.html">Browse projects</a>
+                <a class="ghost-button" href="#contribute">Contribute a project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== projects === -->
+    <section class="section rule" id="projects">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">projects</p>
+                    <p>Each project is its own repo, with its own contributors and its own methodology page.</p>
+                </div>
+                <a href="projects.html">All projects &rarr;</a>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="top"><span class="slug">quartermaster/app</span><span class="pill live">Live</span></div>
+                    <div>
+                        <h3><a href="https://app.quartermasterlabs.com">Quartermaster App</a></h3>
+                        <p>Source historical data, audit its integrity, and see risk, return and drawdowns over any timeframe.</p>
+                    </div>
+                    <ul class="meta-list">
+                        <li><span class="k">data</span><span class="v">Yahoo Finance</span></li>
+                        <li><span class="k">markets</span><span class="v">crypto · equities · commodities</span></li>
+                        <li><span class="k">by</span><span class="v">@priyanshsx</span></li>
+                    </ul>
+                    <div class="actions"><a href="https://app.quartermasterlabs.com">Launch app &rarr;</a><a class="quiet" href="docs.html">Methodology</a></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="top"><span class="slug">quartermaster/launch-lab</span><span class="pill frozen">Frozen</span></div>
+                    <div>
+                        <h3><a href="https://coingecko-long-tail-grant.vercel.app/">Launch Lab</a></h3>
+                        <p>What happens to Solana tokens in the 30 days after they graduate from pump.fun or Meteora.</p>
+                    </div>
+                    <ul class="meta-list">
+                        <li><span class="k">data</span><span class="v">CoinGecko · Solana RPC</span></li>
+                        <li><span class="k">markets</span><span class="v">crypto · onchain</span></li>
+                        <li><span class="k">by</span><span class="v">@priyanshsx · @Chaurasiasagar01</span></li>
+                    </ul>
+                    <div class="actions"><a href="https://coingecko-long-tail-grant.vercel.app/">Open project &rarr;</a><a class="quiet" href="https://github.com/priyanshsx/coingecko-long-tail-grant">Repo</a></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="top"><span class="slug">quartermaster/agent-audit</span><span class="pill beta">Beta</span></div>
+                    <div>
+                        <h3>Agent Audit</h3>
+                        <p>An independent report card for AI trading agents, built only from their public trades on Hyperliquid.</p>
+                    </div>
+                    <ul class="meta-list">
+                        <li><span class="k">data</span><span class="v">Hyperliquid API</span></li>
+                        <li><span class="k">markets</span><span class="v">crypto · perps</span></li>
+                        <li><span class="k">by</span><span class="v">@priyanshsx · @Chaurasiasagar01</span></li>
+                    </ul>
+                    <div class="actions"><a href="https://github.com/Chaurasiasagar01/audit-master">View repo &rarr;</a><span class="quiet">Not yet hosted</span></div>
+                </article>
+
+                <article class="project-card open">
+                    <span class="slug">quartermaster/your-project</span>
+                    <h3>Have a market question worth answering?</h3>
+                    <p>Propose a tool. If it meets the standard below, it ships here with your name on it.</p>
+                    <a href="https://x.com/brownbaconx">Propose a project &rarr;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== standard === -->
+    <section class="section" id="standard">
+        <div class="wrap">
+            <p class="eyebrow">the standard</p>
+            <h2>A number you cannot check is a number you should not rely on.</h2>
+            <p class="sub">Every listed project meets the same rules, whoever built it.</p>
+            <div class="standard-grid">
+                <div class="card"><div class="num">01</div><h3>Published method</h3><p>Every formula, threshold and data source is written down where users can read it.</p></div>
+                <div class="card"><div class="num">02</div><h3>Data audited first</h3><p>Bad data is excluded and the exclusions are shown, never quietly charted.</p></div>
+                <div class="card"><div class="num">03</div><h3>Reproducible outputs</h3><p>Same inputs, same figures. Frozen snapshots carry a hash anyone can check.</p></div>
+                <div class="card"><div class="num">04</div><h3>Past data only</h3><p>No predictions, signals or recommendations to buy or sell.</p></div>
+                <div class="card"><div class="num">05</div><h3>Limits stated plainly</h3><p>What the data can&rsquo;t show sits on the page, next to what it can.</p></div>
+                <div class="card"><div class="num">06</div><h3>Corrections in public</h3><p>Mistakes go in a changelog, not a silent edit.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================== contribute === -->
+    <section class="section" id="contribute" style="padding-bottom: 96px;">
+        <div class="wrap">
+            <div class="card contribute">
+                <div class="intro">
+                    <p class="eyebrow">contribute</p>
+                    <h2>Bring a tool, improve one, or check our numbers.</h2>
+                    <a class="cta-button" href="https://x.com/brownbaconx">Message @brownbaconx on X</a>
+                </div>
+                <ol class="steps">
+                    <li><span class="n">step 1</span><span class="t"><a href="https://x.com/brownbaconx"><strong>Propose.</strong></a> Message <a href="https://x.com/brownbaconx">@brownbaconx</a> on X with the market question and the data your tool uses.</span></li>
+                    <li><span class="n">step 2</span><span class="t"><strong>Build to the standard.</strong> Published method, audited data, reproducible outputs. Review happens in the open.</span></li>
+                    <li><span class="n">step 3</span><span class="t"><strong>Ship under Quartermaster.</strong> Listed here with its own page, and every contributor credited.</span></li>
+                </ol>
             </div>
         </div>
     </section>
@@ -70,16 +175,18 @@
         <div class="footer-top">
             <span class="footer-brand">quartermasterlabs.com</span>
             <div class="footer-links">
-                <a href="https://app.quartermasterlabs.com">App</a>
+                <a href="projects.html">Projects</a>
+                <a href="contributors.html">Contributors</a>
                 <a href="docs.html">Docs</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
+                <a href="https://github.com/priyanshsx">GitHub</a>
             </div>
         </div>
         <p class="disclaimer">
             Quartermaster is for educational and research purposes only. It is not financial advice,
             and nothing here is a recommendation to buy or sell any asset. Past performance does not
-            predict future results. Market data is sourced from Yahoo Finance and may contain errors
+            predict future results. Each project lists its own data sources, which may contain errors
             or gaps.
         </p>
     </div>

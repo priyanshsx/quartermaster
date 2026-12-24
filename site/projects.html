@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Quartermaster</title>
+    <meta name="description" content="Open-source market research tools for crypto, equities and commodities, built by independent contributors.">
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:title" content="Quartermaster">
+    <meta property="og:description" content="Open-source market research tools for crypto, equities and commodities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://quartermasterlabs.com/projects">
+    <meta property="og:image" content="https://quartermasterlabs.com/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/favicon-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="site-nav">
+    <div class="wrap">
+        <a class="nav-brand" href="/">Quartermaster<span class="mono-accent">_</span></a>
+        <div class="nav-links">
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="contributors.html">Contributors</a>
+            <a href="docs.html">Docs</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a class="cta-button small" href="https://github.com/priyanshsx">GitHub</a>
+        </div>
+    </div>
+</nav>
+
+<main id="main">
+    <div class="wrap">
+        <header class="page-header split">
+            <div>
+                <p class="eyebrow">projects</p>
+                <h1>Project registry</h1>
+                <p class="lede">Open-source market research tools. Every method published, every dataset audited.</p>
+            </div>
+            <label class="search">
+                <span aria-hidden="true">&gt;</span>
+                <span class="visually-hidden">Search projects</span>
+                <input id="q" type="search" placeholder="search markets or data" autocomplete="off">
+            </label>
+        </header>
+
+        <div class="table-scroll" style="padding-bottom: 96px;">
+            <table class="registry">
+                <thead>
+                    <tr>
+                        <th scope="col">Project</th>
+                        <th scope="col">Question it answers</th>
+                        <th scope="col">Market</th>
+                        <th scope="col">Data</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">By</th>
+                        <th scope="col"><span class="visually-hidden">Links</span></th>
+                    </tr>
+                </thead>
+                <tbody id="rows">
+                    <tr>
+                        <td class="name"><a href="https://app.quartermasterlabs.com" style="color: inherit">Quartermaster App</a></td>
+                        <td>What would an investment have returned, and what would I have sat through?</td>
+                        <td class="mono bright">crypto · equities · commodities</td>
+                        <td class="mono">Yahoo Finance</td>
+                        <td><span class="pill live">Live</span></td>
+                        <td class="mono">@priyanshsx</td>
+                        <td class="links"><a href="https://app.quartermasterlabs.com">App</a> · <a class="quiet" href="https://github.com/priyanshsx/quartermaster">Repo</a></td>
+                    </tr>
+                    <tr>
+                        <td class="name"><a href="https://coingecko-long-tail-grant.vercel.app/" style="color: inherit">Launch Lab</a></td>
+                        <td>What happens to Solana tokens in the 30 days after they graduate?</td>
+                        <td class="mono bright">crypto · onchain</td>
+                        <td class="mono">CoinGecko · Solana RPC</td>
+                        <td><span class="pill frozen">Frozen</span></td>
+                        <td class="mono">@priyanshsx<br>@Chaurasiasagar01</td>
+                        <td class="links"><a href="https://coingecko-long-tail-grant.vercel.app/">App</a> · <a class="quiet" href="https://github.com/priyanshsx/coingecko-long-tail-grant">Repo</a></td>
+                    </tr>
+                    <tr>
+                        <td class="name">Agent Audit</td>
+                        <td>How have AI trading agents on Hyperliquid actually performed?</td>
+                        <td class="mono bright">crypto · perps</td>
+                        <td class="mono">Hyperliquid API</td>
+                        <td><span class="pill beta">Beta</span></td>
+                        <td class="mono">@priyanshsx<br>@Chaurasiasagar01</td>
+                        <td class="links"><span class="quiet">Not yet hosted</span> · <a href="https://github.com/Chaurasiasagar01/audit-master">Repo</a></td>
+                    </tr>
+                    <tr class="open">
+                        <td colspan="7">Building something that belongs here? <a href="https://x.com/brownbaconx">Propose a project &rarr;</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-top">
+            <span class="footer-brand">quartermasterlabs.com</span>
+            <div class="footer-links">
+                <a href="projects.html">Projects</a>
+                <a href="contributors.html">Contributors</a>
+                <a href="docs.html">Docs</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://github.com/priyanshsx">GitHub</a>
+            </div>
+        </div>
+        <p class="disclaimer">
+            Quartermaster is for educational and research purposes only. It is not financial advice,
+            and nothing here is a recommendation to buy or sell any asset. Past performance does not
+            predict future results. Each project lists its own data sources, which may contain errors
+            or gaps.
+        </p>
+    </div>
+</footer>
+
+<script>
+    // Filter rows by any text in them (name, market, data source, contributor).
+    (function () {
+        var q = document.getElementById('q');
+        var rows = document.querySelectorAll('#rows tr:not(.open)');
+        q.addEventListener('input', function () {
+            var term = q.value.trim().toLowerCase();
+            rows.forEach(function (r) {
+                r.hidden = term !== '' && r.textContent.toLowerCase().indexOf(term) === -1;
+            });
+        });
+    })();
+</script>
+
+</body>
+</html>
